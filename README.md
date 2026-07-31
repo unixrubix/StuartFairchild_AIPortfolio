@@ -29,3 +29,9 @@ The final performance of the detection pipeline worked well, with birds generall
 To explore the project further:
 
 https://github.com/unixrubix/ITAI1378-capstone-group8
+
+## Personal Projects
+
+To highlight a personal project I've worked on -
+
+Drawings Label Extract: Uses PDF parsing, OCR, and OpenCV to find and extract labels from CAD drawings for printing to device labels with a further planned step of capturing the device serial numbers and MAC addresses for records.
