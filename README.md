@@ -20,4 +20,12 @@ Inference on improving outcome: Metrics from course completion or performance al
 
 ## ITAI 1378 - Computer Vision
 
-Course in progress Summer 2026
+This course's capstone project consisted of designing and building a detection and classification pipeline for bird species at my backyard feeder.
+
+The project used the Pytorch framework and the YOLO11Large model with a custom trained classifier model in a secondary pipeline step.
+
+The final performance of the detection pipeline worked well, with birds generally detected correctly and classified according to the 7 bird species the model was trained on.
+
+To explore the project further:
+
+https://github.com/unixrubix/ITAI1378-capstone-group8
