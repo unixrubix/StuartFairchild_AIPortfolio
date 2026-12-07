@@ -2,6 +2,14 @@
 
 A portfolio of work from my AI learning journey. The highlights:
 
+## ITAI 2374 - Robotics Operating System
+
+This course focused on gaining the fundamentals for using the Robotics Operating System by using the Sunfounder PiDog V2 Robot kit. The PiDog is a quadruped dog-like robot similar to the Boston Dynamic's Spot. The PiDog operates on a Raspberry Pi 5 platform with a Robot HAT to handle the servo and sensor integration.
+
+The PiDog gives a unique study on movement and sensing environment with the quadruped design. The platform also includes capability for integration with LLM platforms and enough onboard power to run a local Ollama model. All of which we covered in this course.
+
+The culmination of the course is found in the example provided - our final project focused on an autonomous peer detection and pathfinding solution that would have 2 of the PiDogs autonomously move through a room to find their peer and bark when the peer is detected.
+
 ## ITAI 1371 - Machine Learning
 
 My final project for this course culminates the course's totality. I used a Kaggle dataset "HR Analytics: Job Change of Data Scientists" with the goal of predicting the likelihood of a candidate from a company's training course to look for a new job with the company after training is complete.
